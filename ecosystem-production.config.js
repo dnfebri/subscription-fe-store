@@ -2,7 +2,7 @@ module.exports = {
   apps: [
     {
       name: "dev-store-sub",
-      script: "pnpm",
+      script: "yarn",
       args: "start",
       cwd: "/var/www/dev-subscription/sub-fe-store",
       instances: 1,
@@ -10,7 +10,7 @@ module.exports = {
       watch: false,
       max_memory_restart: "1G",
       env: {
-        NODE_ENV: "developer",
+        NODE_ENV: "development",
       },
     },
   ],

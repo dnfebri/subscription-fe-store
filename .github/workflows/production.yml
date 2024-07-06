@@ -22,7 +22,7 @@ jobs:
             cd /var/www/dev-subscription/sub-fe-store
             git reset --hard
             git pull origin main
-            yarn install
-            yarn build
+            pnpm install
+            pnpm build
             pm2 stop ecosystem-production.config.js
             pm2 start ecosystem-production.config.js

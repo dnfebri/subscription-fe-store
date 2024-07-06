@@ -4,17 +4,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "magnercare-dev.s3.ap-southeast-1.amazonaws.com",
-        port: "",
-      },
-      {
-        protocol: "https",
-        hostname: "magnercare-prod.s3.ap-southeast-1.amazonaws.com",
-        port: "",
-      },
-      {
-        protocol: "https",
-        hostname: "magnercare-vercel.s3.ap-southeast-1.amazonaws.com",
+        hostname: "subscription-bbiz-dev.ap-southeast-1.amazonaws.com",
         port: "",
       },
     ],

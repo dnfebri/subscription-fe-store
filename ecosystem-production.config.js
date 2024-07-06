@@ -2,7 +2,7 @@ module.exports = {
   apps: [
     {
       name: "dev-store-sub",
-      script: "yarn",
+      script: "pnpm",
       args: "start",
       cwd: "/var/www/dev-subscription/sub-fe-store",
       instances: 1,

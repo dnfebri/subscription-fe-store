@@ -7,6 +7,11 @@ const nextConfig = {
         hostname: "subscription-bbiz-dev.s3.ap-southeast-1.amazonaws.com",
         port: "",
       },
+      {
+        protocol: "https",
+        hostname: "subscription-bbiz-dev.s3.ap-southeast-1.amazonaws.com",
+        port: "",
+      },
     ],
   },
   trailingSlash: true,

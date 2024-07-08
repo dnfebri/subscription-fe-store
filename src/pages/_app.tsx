@@ -41,8 +41,14 @@ const MyApp = ({ Component, pageProps }: AppProps) => {
   } = useLayout();
   const [isActiceStore, setIsActiceStore] = useState();
   const getIsActiveStore = async () => {
-    const response = await ApiAxios.get(ENDPOINT.activeStore);
-    setIsActiceStore(response.data.data);
+    try {
+      const response = await ApiAxios.get(ENDPOINT.activeStore);
+      setIsActiceStore(response.data.data);
+    } catch (error) {
+      console.log(error);
+      setIsError(true);
+      setIsMessage("Store Error");
+    }
   };
   useEffect(() => {
     if (isSuccess && isMessage !== "") {
